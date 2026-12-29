@@ -1,0 +1,105 @@
+I have 4 years of experience as a React.js Frontend Developer.
+
+My technical skills include:
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Redux Toolkit
+- TypeScript
+- Tailwind CSS
+- Bootstrap
+- SQL
+
+I am preparing for frontend developer interviews and would like guidance on the following:
+
+1. What interview questions should I expect for a React.js Frontend Developer role with 4 years of experience?
+2. What technical topics should I focus on and prepare thoroughly?
+3. What React.js, JavaScript, TypeScript, Redux, and frontend system design questions are commonly asked in interviews?
+4. What coding, debugging, and practical scenario-based questions can I expect?
+5. What behavioral and project-related questions should I prepare for?
+6. Can you provide a complete interview preparation roadmap, including important concepts, frequently asked questions, and tips for cracking interviews at product-based and service-based companies?
+
+Please provide topic-wise interview questions along with detailed answers and explanations suitable for a Frontend Developer with 4 years of experience.
+
+
+
+    "orderid": "order_Tead9bAkYtxFBN",
+    "keyId": "rzp_test_TdPG1TSO4wF9tC",
+
+
+
+my personal prepared questions if any mistakes correct and rewrite properly 
+1.how to write producs in loop conditon 
+2.print the products are in j son formate
+3.for loop code
+4.write arrays
+5.how to call api data
+6.How do you handle forms in React?
+7.API optimization
+8.Debouncing/throttling
+9.Pagination
+10.print 4 highest number
+11.print higest in the series
+12.API returns 401. What will you do?
+13.react hooks and rendering & performance
+14.Redux + API + JWT
+
+
+
+
+what is lazy loading how handle it tell give me in code example and where we are using lazy loading with example also rewrite
+
+
+
+App
+ +-- Header
+ +-- Navbar
+ +-- ProductList
+ ¦    +-- ProductCard
+ +-- Cart
+ +-- Footer
+
+
+api calling 
+how to write loop 
+write if and else condition 
+
+
+
+
+
+
+
+let arry = [10,-12,13,14,15,15,16,17]
+
+let sortarry = arry.sort((a,b)=>a-b)
+//let uniqe = [...new Set(sortarry)]
+//console.log(uniqe[uniqe.length - 2])
+//console.log(uniqe)
+let large = sortarry[arry.length -1]
+
+for (let i = sortarry.length-2;i>0;i--){
+  if(large!= sortarry[i]){
+    console.log(sortarry[i])
+    break
+  }
+}
+
+
+
+
+const arry = [10, 10, 20, 30, 40, 49, 58, -19, 37, 62];
+
+let uniqueArray = [];
+
+for (let i = 0; i < arry.length; i++) {
+  if (!uniqueArray.includes(arry[i])) {
+    uniqueArray.push(arry[i]);
+  }
+}
+
+uniqueArray.sort((a, b) => a - b);
+
+console.log(uniqueArray);
+console.log(uniqueArray[uniqueArray.length - 2]);

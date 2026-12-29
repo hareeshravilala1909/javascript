@@ -1,0 +1,38 @@
+import React, { useState } from "react";
+import { FaStar } from "react-icons/fa";
+
+function Star() {
+  const stars = [1, 2, 3, 4, 5];
+
+  const [rating, setRating] = useState(0);
+  const [hover, setHover] = useState(0);
+
+  return (
+    <div className="container text-center mt-5">
+      <h2>5 Star Rating</h2>
+
+      <div className="mt-4">
+        {stars.map((star) => (
+          <FaStar key={star} size={40}
+            className={
+              star <= (hover || rating)
+                ? "mx-1 text-warning"
+                : "mx-1 text-secondary"
+            }
+            onMouseEnter={() => setHover(star)}
+            onMouseLeave={() => setHover(0)}
+            onClick={() => setRating(star)}
+          />
+        ))}
+      </div>
+
+      <p className="mt-3">
+        Rating: {rating}/5
+      </p>
+    </div>
+  );
+}
+
+export default Star;
+
+DARSHANAVAIL

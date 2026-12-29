@@ -1,0 +1,73 @@
+# HAREESH RAVILALA
+
+**React.js Developer | Frontend Developer**
+Hyderabad, India | +91-9703394274 | [ravilalahareesh3@gmail.com](mailto:ravilalahareesh3@gmail.com)
+
+## PROFESSIONAL SUMMARY
+
+IT professional with 4 years of experience at Tata Consultancy Services, with hands-on experience in React.js frontend development through project work and application development tasks. Skilled in React.js, JavaScript (ES6+), TypeScript, React Hooks, Redux Toolkit, React Router, REST APIs, Axios, Bootstrap, and responsive UI development. Experienced in developing reusable components, integrating APIs, debugging frontend issues, and working in Agile/Scrum environments.
+
+## TECHNICAL SKILLS
+
+**Frontend:** React.js, JavaScript (ES6+), TypeScript, HTML5, CSS3
+**React:** React Hooks, Functional Components, React Router, Reusable Components
+**State Management:** Redux, Redux Toolkit, Context API
+**API Integration:** REST APIs, Axios, Fetch API, Postman
+**UI & Styling:** Bootstrap, Tailwind CSS, Responsive Web Design
+**Database:** MS SQL
+**Tools:** Git, GitHub, VS Code, Postman
+**Methodologies:** Agile/Scrum
+
+## PROFESSIONAL EXPERIENCE
+
+### Tata Consultancy Services (TCS) — Hyderabad, India
+
+**Systems Engineer | May 2022 – Present**
+
+* Contributed to frontend development and application enhancement activities using React.js, JavaScript, HTML5, CSS3, and Bootstrap.
+* Developed reusable React functional components using React Hooks to support maintainable and modular user interfaces.
+* Integrated REST APIs using Axios and Fetch API to retrieve and display application data.
+* Implemented client-side navigation and application workflows using React Router.
+* Used Redux/Redux Toolkit and Context API for application state management where required.
+* Developed responsive interfaces for desktop, tablet, and mobile screen sizes.
+* Debugged frontend issues and collaborated with development, backend, and project teams to deliver application changes.
+* Worked in Agile/Scrum environments and participated in application releases and defect resolution activities.
+
+## PROJECT EXPERIENCE
+
+### Temple Booking & Management System
+
+**Technologies:** React.js, JavaScript, HTML5, CSS3, Bootstrap, Redux Toolkit, React Router, REST APIs, Axios
+
+* Developed React.js-based user interface modules for a temple booking and management application.
+* Created reusable functional components to improve frontend maintainability and consistency.
+* Integrated REST APIs using Axios to retrieve and display application data.
+* Implemented navigation and application workflows using React Router.
+* Used Redux Toolkit for centralized state management.
+* Built responsive interfaces using Bootstrap and CSS.
+* Debugged UI and integration issues and validated frontend functionality across application workflows.
+
+## CERTIFICATIONS
+
+* ReactJS Developer Certification — Udemy
+* Google Cloud Associate Certification — verify exact certification title
+
+## EDUCATION
+
+**Bachelor of Technology (B.Tech), Mechanical Engineering**
+Jawaharlal Nehru Technological University | 2021 | CGPA: 7.12
+
+
+
+
+
+
+[
+{
+  "fruits": [
+    { type: "fruits", value: "orange" },      
+    { type: "fruits", value: "apple" }        
+  ],
+  "veg": [ { type: "veg", value: "cucumber" } ] 
+  }
+]
